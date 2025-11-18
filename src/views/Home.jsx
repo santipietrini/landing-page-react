@@ -1,6 +1,8 @@
 // This is you home view, which is being render on main.jsx
 import reactLogo from "../assets/reactLogo.png"
 import { Navbar } from "../components/Navbar";
+import Jumbotron from "../components/jumbotron";
+import card from "../components/card";
 
 const Home = () => {
 

@@ -1,5 +1,3 @@
-// This is a component which is being used in Home.jsx
-
 export const Navbar = () => {
     return (
         <nav className="navbar navbar-expand-lg bg-body-tertiary bg-dark" data-bs-theme="dark">
